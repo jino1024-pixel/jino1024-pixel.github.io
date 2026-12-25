@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오답세탁소 쌍둥이 시험지</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="숫자만 바꾼 쌍둥이 문제로 만든 시험지예요. 오답세탁소 앱에서 열어 풀어 보세요.">
+<link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#2c62dc">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="오답세탁소">
+<meta property="og:title" content="오답세탁소 쌍둥이 시험지">
+<meta property="og:description" content="숫자만 바꾼 쌍둥이 문제로 만든 시험지예요. 오답세탁소 앱에서 열어 풀어 보세요.">
+<meta property="og:image" content="https://odap.kr/img/og.png?v=1">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="세탁기 모양의 오답세탁소 앱 아이콘과 '필기로 얼룩진 오답, 깨끗하게 빨아서 다시 풀어요' 문구">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Do Hyeon";src:url(../img/dohyeon.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+color:#16213f;background:#fff;word-break:keep-all;overflow-wrap:anywhere}
+main,nav>div,footer>div{max-width:760px;margin:0 auto;padding-inline:20px}main{padding-block:40px 72px}
+h1,h2,.logo{font-family:"Do Hyeon","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400;line-height:1.2}
+h1{font-size:40px;margin:0 0 20px}h2{font-size:27px;margin:48px 0 12px}h3{font-size:18px;margin-top:28px}
+a{color:#2c62dc}code,pre{background:#eef2f8;border-radius:6px}code{padding:1px 5px}pre{padding:14px;overflow-x:auto}
+nav{background:#2c62dc}nav>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding-block:14px;font-size:16px}
+nav a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}nav a:hover{text-decoration:underline}
+nav .logo{font-size:23px;gap:10px;margin-right:auto}nav img{width:34px;height:34px;border-radius:9px}
+footer{background:#132048;color:#d5def5;font-size:15px}footer>div{padding-block:24px}footer a{color:inherit}
+:focus-visible{outline:3px solid #ffb020;outline-offset:3px}
+
+.card{border:1px solid #dfe5f0;border-radius:16px;padding:24px;margin-top:8px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:14px;background:#2c62dc;color:#fff;
+text-decoration:none;font-weight:700;font-size:18px;margin-top:16px}.btn.sub{background:#eef2f8;color:#16213f}
+.note{color:#5a6684;font-size:15px}</style></head><body>
+<nav><div><a class="logo" href="../"><img src="../icon.png" alt="">오답세탁소</a></div></nav>
+<main>
+<h1>쌍둥이 시험지가 도착했어요</h1>
+<div class="card">
+<p id="msg">숫자만 바꾼 쌍둥이 문제로 만든 시험지예요. 오답세탁소 앱에서 열면 바로 풀거나 인쇄할 수 있어요.</p>
+<a class="btn" id="open" href="#">오답세탁소에서 열기</a>
+<a class="btn sub" href="https://apps.apple.com/kr/app/id6831548006">App Store에서 받기</a>
+<p class="note">앱이 열리지 않으면 먼저 앱을 설치한 뒤 이 링크를 다시 눌러 주세요. 안드로이드 앱은 곧 나와요.</p>
+</div>
+<p class="note">링크에 담긴 내용은 주소의 # 뒤에 있어 이 웹사이트로 전송되지 않아요. 휴대폰 안에서 바로 오답세탁소 앱으로 넘겨요.</p>
+</main>
+<footer><div>문의·신고 <a href="mailto:info@odap.kr">info@odap.kr</a></div></footer>
+<script>
+(function(){
+  var h = location.hash;
+  var a = document.getElementById("open");
+  if (!h || h.length < 4) {
+    document.getElementById("msg").textContent = "링크가 잘렸어요. 보낸 사람에게 링크를 다시 받아 주세요.";
+    a.style.display = "none";
+    return;
+  }
+  var app = "odap://exam" + h;
+  a.href = app;
+  // 앱이 있으면 바로 열린다 (없으면 이 페이지가 그대로 남는다)
+  setTimeout(function(){ location.href = app; }, 300);
+})();
+</script>
+</body></html>
